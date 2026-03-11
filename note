@@ -3,3 +3,5 @@ test
 
 spark.conf.set(f"fs.azure.account.key.{storage_account}.dfs.core.windows.net", "your account key")
 
+df=spark. Read.option("header","true").parquet("/path")
+
